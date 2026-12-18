@@ -1,4 +1,4 @@
-TARGET = day_4
+TARGET = day_5
 
 run: build/$(TARGET)
 	@echo ----------
